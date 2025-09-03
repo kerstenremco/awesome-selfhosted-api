@@ -1,0 +1,4 @@
+Pyyaml==6.0.2
+fastapi==0.116.1
+fastapi-cli==0.0.10
+sqlalchemy==2.0.43

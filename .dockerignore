@@ -1,0 +1,5 @@
+venv/
+awesome-selfhosted-data/
+.DS_Store
+projects.db
+__pycache__/
